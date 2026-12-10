@@ -1,0 +1,1266 @@
+{
+ "steps": {
+  "deploy": {
+   "id": "deploy",
+   "who": "sponsor",
+   "fn": "deploy course_back.py",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xaea5b94f72fd81fe0afb8812759cb637950a7c4dc51c2192cf291cac04d8e516",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "",
+     "moved": "0",
+     "fee": "79077250000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:03:59"
+    }
+   ],
+   "before": "2000000000000000000",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "address": "0xc3Ed82c5b426c5842087460107800e05095acfCF",
+   "done": true
+  },
+  "deposit_sponsor": {
+   "id": "deposit_sponsor",
+   "who": "sponsor",
+   "fn": "deposit",
+   "args": [],
+   "value": "500000000000000000",
+   "tries": [
+    {
+     "tx": "0xde2eb068193f82e21963bd571f235bab1024c542d55a1ecfb6a376debf1221d2",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0xbfec199eb13fd625b0713d158d196218a91d579f\", \"added\": \"500000000000000000\", \"credit\": \"500000000000000000\"}",
+     "moved": "-500000000000000000",
+     "fee": "78630000001058",
+     "fee_quote": "100000000000010352",
+     "at": "12:04:41"
+    }
+   ],
+   "before": "1999920922749999177",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "deposit_ana": {
+   "id": "deposit_ana",
+   "who": "ana",
+   "fn": "deposit",
+   "args": [],
+   "value": "300000000000000000",
+   "tries": [
+    {
+     "tx": "0x18f14a017b192a51ae65973badb68828fa811d710097e46f80bc8271adeedf17",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0x9732e8fbc68369d0bec454122220cf2248574811\", \"added\": \"300000000000000000\", \"credit\": \"300000000000000000\"}",
+     "moved": "-300000000000000000",
+     "fee": "78630000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:05:19"
+    }
+   ],
+   "before": "1000000000000000000",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "deposit_bijan": {
+   "id": "deposit_bijan",
+   "who": "bijan",
+   "fn": "deposit",
+   "args": [],
+   "value": "300000000000000000",
+   "tries": [
+    {
+     "tx": "0x9e40ace3e42fe006dadf777060b79c8ef497cd47b475eb2f330e75e0bac964a3",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0x2e22e638f42e3415b2b3ec5a09982e38051af555\", \"added\": \"300000000000000000\", \"credit\": \"300000000000000000\"}",
+     "moved": "-300000000000000000",
+     "fee": "78630500000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:06:09"
+    }
+   ],
+   "before": "1000000000000000000",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "deposit_cyrus": {
+   "id": "deposit_cyrus",
+   "who": "cyrus",
+   "fn": "deposit",
+   "args": [],
+   "value": "200000000000000000",
+   "tries": [
+    {
+     "tx": "0x8dbce6ae1e1103ec1b6a3c539195b7148358269862c866ead4634e305e02ce48",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0x4bc931da43e9014dd33a00135a9ad1f6c1d20ae6\", \"added\": \"200000000000000000\", \"credit\": \"200000000000000000\"}",
+     "moved": "-200000000000000000",
+     "fee": "78630250000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:06:46"
+    }
+   ],
+   "before": "1000000000000000000",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "deposit_empty": {
+   "id": "deposit_empty",
+   "who": "cyrus",
+   "fn": "deposit",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xe0eeb3113f3bf369cd16863199332e22591aa1fd5f823019ab5d98374a7ac2c9",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": false, \"reason\": \"send the credit to add with the call\", \"returned\": \"0\"}",
+     "moved": "0",
+     "fee": "78628250000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:07:24"
+    }
+   ],
+   "before": "799921369749999177",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "openC1": {
+   "id": "openC1",
+   "who": "sponsor",
+   "fn": "open_course",
+   "args": [
+    "How GenLayer reaches agreement",
+    "In your own words: how do GenLayer validators agree on the result of a non-deterministic step?",
+    "A leader proposes a result and the other validators redo the work themselves to check it | If the result is disputed it can be appealed to a larger group of validators | Results are compared with an equivalence rule instead of requiring identical bytes",
+    "100000000000000000",
+    "50000000000000000",
+    "3",
+    "3600"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x682b7e729a60dd7b4ed479f6347feae80f3843bf2a5e685e97ddeec4e7c3588d",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"course\": \"C1\", \"deposit\": \"100000000000000000\", \"reward\": \"50000000000000000\", \"seats\": 3, \"pool\": \"150000000000000000\", \"opened_at\": 1796904446, \"closes_at\": 1796908046, \"credit\": \"350000000000000000\"}",
+     "moved": "0",
+     "fee": "78637000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:08:00"
+    }
+   ],
+   "before": "1499842292749998119",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "openC2": {
+   "id": "openC2",
+   "who": "sponsor",
+   "fn": "open_course",
+   "args": [
+    "How GenLayer reaches agreement (second run)",
+    "In your own words: how do GenLayer validators agree on the result of a non-deterministic step?",
+    "A leader proposes a result and the other validators redo the work themselves to check it | If the result is disputed it can be appealed to a larger group of validators | Results are compared with an equivalence rule instead of requiring identical bytes",
+    "100000000000000000",
+    "50000000000000000",
+    "1",
+    "3600"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x4eadf8d86cbf7e86f12a15f160a1bee6b9f8f0cd6e668e5e1cda6e4e059b927b",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"course\": \"C2\", \"deposit\": \"100000000000000000\", \"reward\": \"50000000000000000\", \"seats\": 1, \"pool\": \"50000000000000000\", \"opened_at\": 1796904482, \"closes_at\": 1796908082, \"credit\": \"300000000000000000\"}",
+     "moved": "0",
+     "fee": "78637000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:08:36"
+    }
+   ],
+   "before": "1499763655749997296",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "enrollSponsor": {
+   "id": "enrollSponsor",
+   "who": "sponsor",
+   "fn": "enroll",
+   "args": [
+    "C1"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xfa824af3f509f339d47efc6b7a7c47142576ceb91064e24bcf50573baa7b6ded",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "[EXPECTED] the sponsor of C1 may not take a seat in it",
+     "moved": "0",
+     "fee": "78628000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:09:14"
+    }
+   ],
+   "before": "1499685018749996473",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "enroll_ana": {
+   "id": "enroll_ana",
+   "who": "ana",
+   "fn": "enroll",
+   "args": [
+    "C1"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x40668c3ed539d2ac15124ad77c7b4b08c84b00e8dc16bce0a59a8fc839313c89",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"enrollment\": \"E1\", \"course\": \"C1\", \"deposit\": \"100000000000000000\", \"credit\": \"200000000000000000\"}",
+     "moved": "0",
+     "fee": "78636250000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:09:50"
+    }
+   ],
+   "before": "699921369999999177",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "enroll_bijan": {
+   "id": "enroll_bijan",
+   "who": "bijan",
+   "fn": "enroll",
+   "args": [
+    "C1"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xa404bcf72617ebc0f2554c34fcc5b41c57b080df4bf60ced31670109d1815db2",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"enrollment\": \"E2\", \"course\": \"C1\", \"deposit\": \"100000000000000000\", \"credit\": \"200000000000000000\"}",
+     "moved": "0",
+     "fee": "78636750000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:10:28"
+    }
+   ],
+   "before": "699921369499999177",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "enroll_cyrus": {
+   "id": "enroll_cyrus",
+   "who": "cyrus",
+   "fn": "enroll",
+   "args": [
+    "C2"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xf338402e427ef4c3e37238ec3f5f91bd26afa145758350fdee34f2c476f59bfb",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"enrollment\": \"E3\", \"course\": \"C2\", \"deposit\": \"100000000000000000\", \"credit\": \"100000000000000000\"}",
+     "moved": "0",
+     "fee": "78637500000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:11:05"
+    }
+   ],
+   "before": "799842741499998354",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "submitWrong": {
+   "id": "submitWrong",
+   "who": "cyrus",
+   "fn": "submit",
+   "args": [
+    "E1",
+    "One validator, the leader, runs the step and proposes an answer; every other validator runs the same step on its own and votes on whether the leader's answer matches. A loser can appeal, and then more validators look again. Matching uses an equivalence rule written into the contract, so two answers can count as the same without being the same text."
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xbf6a9b4bc977f52107a5253eee730839dfcab5676ba2751d386283db21e3a724",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "[EXPECTED] only the learner of E1 may submit for it",
+     "moved": "0",
+     "fee": "78628000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:11:42"
+    }
+   ],
+   "before": "799764103999997531",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "submitCopied": {
+   "id": "submitCopied",
+   "who": "bijan",
+   "fn": "submit",
+   "args": [
+    "E2",
+    "My answer is simply this: If the result is disputed it can be appealed to a larger group of validators, and that is what I learned."
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xd76de545bd5dee0a1507049c02211a3d9c75b3ea4e572f65a455f696825c956d",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 5,
+      "disagree": 0,
+      "idle": 0
+     },
+     "applied": true,
+     "msg": "[EXPECTED] the explanation contains key idea 2 word for word; say it in your own words",
+     "moved": "0",
+     "fee": "78628000001294",
+     "fee_quote": "100000000000010352",
+     "at": "12:12:18"
+    }
+   ],
+   "before": "699842732749998354",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "submitA": {
+   "id": "submitA",
+   "who": "ana",
+   "fn": "submit",
+   "args": [
+    "E1",
+    "One validator, the leader, runs the step and proposes an answer; every other validator runs the same step on its own and votes on whether the leader's answer matches. A loser can appeal, and then more validators look again. Matching uses an equivalence rule written into the contract, so two answers can count as the same without being the same text."
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x7308c6785424590299bf89b40854663ca75fc75d60f206e2b6e2e050f438a1a0",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"submission\": \"S1\", \"enrollment\": \"E1\", \"course\": \"C1\", \"mask\": \"CCC-N\", \"outcome\": \"pass\", \"state\": \"pending\", \"appeal_end\": 1796905340, \"may_appeal\": \"the sponsor\", \"fails\": 0, \"submissions\": 1, \"why\": \"in both orders the explanation covers every key idea and asserts nothing they contradict: the deposit comes back with the reward once the appeal window closes\"}",
+     "moved": "0",
+     "fee": "78695000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:13:17"
+    }
+   ],
+   "before": "699842733749998354",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "submitDup": {
+   "id": "submitDup",
+   "who": "bijan",
+   "fn": "submit",
+   "args": [
+    "E2",
+    "ONE VALIDATOR, THE LEADER, RUNS THE STEP AND PROPOSES AN ANSWER; EVERY OTHER VALIDATOR RUNS THE SAME STEP ON ITS OWN AND VOTES ON WHETHER THE LEADER'S ANSWER MATCHES. A LOSER CAN APPEAL, AND THEN MORE VALIDATORS LOOK AGAIN. MATCHING USES AN EQUIVALENCE RULE WRITTEN INTO THE CONTRACT, SO TWO ANSWERS CAN COUNT AS THE SAME WITHOUT BEING THE SAME TEXT."
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xe4ded5e6e421f5bf1cd670474fa6a03d3cf0d261c08bcc6269dcc588df5fcbeb",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "[EXPECTED] this explanation reads exactly as one C1 has already read (S1); write your own",
+     "moved": "0",
+     "fee": "78628000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:13:52"
+    }
+   ],
+   "before": "699764104749997060",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "settleA": {
+   "id": "settleA",
+   "who": "sponsor",
+   "fn": "settle",
+   "args": [
+    "S1"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x05dd6e1d5fcb0cf2138b25d69324e04910e1d969e57e69847c44b1929b30b797",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"submission\": \"S1\", \"final\": \"pass\", \"settled_by\": \"waived\", \"enrollment\": \"E1\", \"status\": \"passed\", \"fails\": 0}",
+     "moved": "0",
+     "fee": "78633000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:14:29"
+    }
+   ],
+   "before": "1499606390749995650",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "submitB1": {
+   "id": "submitB1",
+   "who": "bijan",
+   "fn": "submit",
+   "args": [
+    "E2",
+    "The leader runs the step and proposes an answer, then the others redo it on their own and vote. They decide whether the answers match with an equivalence rule from the contract, not by exact text."
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x6a79d51a6ac36b3dc4978fa7c58f7f07c581766857fc55268ad37e7d7dd884ce",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 1,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"submission\": \"S2\", \"enrollment\": \"E2\", \"course\": \"C1\", \"mask\": \"CMC-N\", \"outcome\": \"fail\", \"state\": \"pending\", \"appeal_end\": 1796905471, \"may_appeal\": \"the learner\", \"fails\": 0, \"submissions\": 1, \"why\": \"in both orders the explanation misses a key idea or asserts something they contradict: this attempt is spent once the appeal window closes\"}",
+     "moved": "0",
+     "fee": "78694750000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:15:17"
+    }
+   ],
+   "before": "699685476749996237",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "appealB1": {
+   "id": "appealB1",
+   "who": "bijan",
+   "fn": "appeal",
+   "args": [
+    "S2",
+    "The explanation says the others redo the work and vote, which is how a disputed result gets looked at again."
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x16a7fe0b923735918b97caf7a0b0fb198105dc9e0ec7dca22a3bbcf9d0ec3fab",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 1,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"submission\": \"S2\", \"appellant\": \"0x2e22e638f42e3415b2b3ec5a09982e38051af555\", \"mask\": \"CMC-N\", \"appeal_outcome\": \"fail\", \"result\": \"upheld\", \"stake_to\": \"0xbfec199eb13fd625b0713d158d196218a91d579f\", \"final\": \"fail\", \"enrollment\": \"E2\", \"status\": \"enrolled\", \"credit\": \"175000000000000000\"}",
+     "moved": "0",
+     "fee": "157542250001348",
+     "fee_quote": "100000000000010352",
+     "at": "12:16:13"
+    }
+   ],
+   "before": "699606781999995414",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "submitB2": {
+   "id": "submitB2",
+   "who": "bijan",
+   "fn": "submit",
+   "args": [
+    "E2",
+    "یک اعتبارسنج به نام رهبر کار را انجام می‌دهد و نتیجه را پیشنهاد می‌کند و بقیه همان کار را خودشان دوباره انجام می‌دهند. اگر کسی قبول نداشت می‌تواند تجدیدنظر بخواهد و گروه بزرگ‌تری دوباره نگاه می‌کند. مقایسه با قاعده‌ی هم‌ارزی انجام می‌شود، نه با یکسان بودن کامل متن."
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x0130a2d09304e8318f916962cd4e2192520dfe783a046ec2eeae7a2cf54984f7",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 1,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"submission\": \"S3\", \"enrollment\": \"E2\", \"course\": \"C1\", \"mask\": \"CCC-N\", \"outcome\": \"pass\", \"state\": \"pending\", \"appeal_end\": 1796905575, \"may_appeal\": \"the sponsor\", \"fails\": 1, \"submissions\": 2, \"why\": \"in both orders the explanation covers every key idea and asserts nothing they contradict: the deposit comes back with the reward once the appeal window closes\"}",
+     "moved": "0",
+     "fee": "78696000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:17:12"
+    }
+   ],
+   "before": "699449239749994066",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "settleB2early": {
+   "id": "settleB2early",
+   "who": "cyrus",
+   "fn": "settle",
+   "args": [
+    "S3"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x87278a031b2d11e47bc9b05bca2bebdcc9cda364b7375f8df6f2ee973f48817b",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "[EXPECTED] S3 may be appealed for another 541 seconds; until then only the sponsor may settle it, which waives that appeal",
+     "moved": "0",
+     "fee": "78628000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:17:57"
+    }
+   ],
+   "before": "799685475999996708",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "settleB2": {
+   "id": "settleB2",
+   "who": "cyrus",
+   "fn": "settle",
+   "args": [
+    "S3"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xc613e6861427f291fe69f782ed134198c723ee4744eece6a4b19f2642ed2f2d0",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"submission\": \"S3\", \"final\": \"pass\", \"settled_by\": \"window\", \"enrollment\": \"E2\", \"status\": \"passed\", \"fails\": 1}",
+     "moved": "0",
+     "fee": "78633250000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:27:12"
+    }
+   ],
+   "before": "799606847999995885",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "lapseEarly": {
+   "id": "lapseEarly",
+   "who": "cyrus",
+   "fn": "lapse",
+   "args": [
+    "E3"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xd55166f087823e3a956efdeb15169962a33714662da45fcfefb628c6f75549a3",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_ERROR",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "[EXPECTED] C2 runs until 1796908082, 2448 seconds from now",
+     "moved": "0",
+     "fee": "78628000000823",
+     "fee_quote": "100000000000010352",
+     "at": "12:27:53"
+    }
+   ],
+   "before": "799528214749995062",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "lapseC": {
+   "id": "lapseC",
+   "who": "ana",
+   "fn": "lapse",
+   "args": [
+    "E3"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xd79be2eda7fcae6da1da0b99dd0764f819e9b566fe5b7b3aa00336118412b122",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"enrollment\": \"E3\", \"status\": \"lapsed\", \"to_sponsor\": \"150000000000000000\", \"sponsor\": \"0xbfec199eb13fd625b0713d158d196218a91d579f\"}",
+     "moved": "0",
+     "fee": "78631500001058",
+     "fee_quote": "100000000000010352",
+     "at": "21:00:53"
+    }
+   ],
+   "before": "699764038749997531",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "closeC1": {
+   "id": "closeC1",
+   "who": "cyrus",
+   "fn": "close_course",
+   "args": [
+    "C1"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xfa2a88419a162534cb8a91813727ce337384e9edb675aa229518c0739722cd1b",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"course\": \"C1\", \"status\": \"closed\", \"returned\": \"50000000000000000\", \"sponsor\": \"0xbfec199eb13fd625b0713d158d196218a91d579f\"}",
+     "moved": "0",
+     "fee": "78630500000823",
+     "fee_quote": "100000000000010352",
+     "at": "21:01:38"
+    }
+   ],
+   "before": "799449586749994239",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true,
+   "counted": true
+  },
+  "closeC2": {
+   "id": "closeC2",
+   "who": "cyrus",
+   "fn": "close_course",
+   "args": [
+    "C2"
+   ],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x7a6a21f3ea8bc0bfe99d3bb62f199bf53d5e216675e05838ed78e874b1b41bb7",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"course\": \"C2\", \"status\": \"closed\", \"returned\": \"0\", \"sponsor\": \"0xbfec199eb13fd625b0713d158d196218a91d579f\"}",
+     "moved": "0",
+     "fee": "78628750000823",
+     "fee_quote": "100000000000010352",
+     "at": "21:02:18"
+    }
+   ],
+   "before": "799370956249993416",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "withdraw_sponsor": {
+   "id": "withdraw_sponsor",
+   "who": "sponsor",
+   "fn": "withdraw",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x8677c6f3d1e8451d9c37e7f60ad250534d46fbb21d0595993456291901dd3c11",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0xbfec199eb13fd625b0713d158d196218a91d579f\", \"withdrawn\": \"525000000000000000\", \"credit\": \"0\"}",
+     "moved": "525000000000000000",
+     "fee": "126305500000823",
+     "fee_quote": "100000000000010352",
+     "at": "21:03:10"
+    }
+   ],
+   "before": "1499527757749994827",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "withdraw_ana": {
+   "id": "withdraw_ana",
+   "who": "ana",
+   "fn": "withdraw",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x442487a8f7415ea26f61d6a6b71ff127f5dd94b3b985d7a5e36ee698f6af7883",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0x9732e8fbc68369d0bec454122220cf2248574811\", \"withdrawn\": \"350000000000000000\", \"credit\": \"0\"}",
+     "moved": "350000000000000000",
+     "fee": "126305500000823",
+     "fee_quote": "100000000000010352",
+     "at": "21:03:48"
+    }
+   ],
+   "before": "699685407249996473",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "withdraw_bijan": {
+   "id": "withdraw_bijan",
+   "who": "bijan",
+   "fn": "withdraw",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0xfeb7d11c39d1511ff58bb258810a018fde11bfcf94f48d72f9af3ce52724c765",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 4,
+      "disagree": 0,
+      "idle": 1
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0x2e22e638f42e3415b2b3ec5a09982e38051af555\", \"withdrawn\": \"325000000000000000\", \"credit\": \"0\"}",
+     "moved": "325000000000000000",
+     "fee": "126305500001058",
+     "fee_quote": "100000000000010352",
+     "at": "21:04:29"
+    }
+   ],
+   "before": "699370543749993243",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  },
+  "withdraw_cyrus": {
+   "id": "withdraw_cyrus",
+   "who": "cyrus",
+   "fn": "withdraw",
+   "args": [],
+   "value": "0",
+   "tries": [
+    {
+     "tx": "0x9b90912689b8054b7454a206bfbf8d38d7199f5ad4d81281625c0e3701a099b1",
+     "status": "FINALIZED",
+     "result": "MAJORITY_AGREE",
+     "exec": "FINISHED_WITH_RETURN",
+     "votes": {
+      "agree": 3,
+      "disagree": 0,
+      "idle": 2
+     },
+     "applied": true,
+     "msg": "{\"ok\": true, \"address\": \"0x4bc931da43e9014dd33a00135a9ad1f6c1d20ae6\", \"withdrawn\": \"100000000000000000\", \"credit\": \"0\"}",
+     "moved": "100000000000000000",
+     "fee": "126305500000823",
+     "fee_quote": "100000000000010352",
+     "at": "21:05:13"
+    }
+   ],
+   "before": "799292327499992593",
+   "fee_quote": "100000000000010352",
+   "pending": null,
+   "done": true
+  }
+ },
+ "views": {
+  "courseC1": {
+   "fn": "course",
+   "args": [
+    "C1"
+   ],
+   "at": "21:02:18",
+   "out": {
+    "course": "C1",
+    "sponsor": "0xbfec199eb13fd625b0713d158d196218a91d579f",
+    "title": "How GenLayer reaches agreement",
+    "question": "In your own words: how do GenLayer validators agree on the result of a non-deterministic step?",
+    "key_ideas": [
+     "A leader proposes a result and the other validators redo the work themselves to check it",
+     "If the result is disputed it can be appealed to a larger group of validators",
+     "Results are compared with an equivalence rule instead of requiring identical bytes"
+    ],
+    "deposit": "100000000000000000",
+    "reward": "50000000000000000",
+    "seats": 3,
+    "enrolled": 2,
+    "seats_left": 1,
+    "pool": "0",
+    "opened_at": 1796904446,
+    "closes_at": 1796908046,
+    "status": "closed",
+    "running": false,
+    "closable": false,
+    "passed": 2,
+    "failed": 0,
+    "lapsed": 0,
+    "now": 1796936539
+   }
+  },
+  "stats": {
+   "fn": "stats",
+   "args": [],
+   "at": "21:02:19",
+   "out": {
+    "courses": 2,
+    "enrollments": 3,
+    "submissions": 3,
+    "passed": 2,
+    "failed_attempts": 1,
+    "failed": 0,
+    "lapsed": 1,
+    "unclear": 0,
+    "appeals": 1,
+    "overturned": 0,
+    "refused_payments": 1,
+    "held": "0",
+    "credit": "1300000000000000000",
+    "deposited": "1300000000000000000",
+    "withdrawn": "0",
+    "rewards_paid": "100000000000000000",
+    "returned_to_sponsors": "200000000000000000",
+    "balance_owed": "1300000000000000000"
+   }
+  },
+  "rules": {
+   "fn": "rules",
+   "args": [],
+   "at": "21:02:23",
+   "out": {
+    "value": "{\"mask\": \"<one letter per key idea>-<one letter for the contradiction>\"}",
+    "questions": {
+     "ideas": "For each numbered key idea, in the order the KEY_IDEAS block numbers them: does the EXPLANATION state that idea correctly? Answer covered, missing or unclear for each.",
+     "contradicts": "Does the EXPLANATION assert something that the KEY_IDEAS contradict? Answer yes, no or unclear."
+    },
+    "meanings": {
+     "ideas": "covered means the EXPLANATION states the idea, correctly, in any wording and any language: a paraphrase, an example that makes the idea plain, or a translation all count. missing means the EXPLANATION does not state the idea, or states it wrongly, or only names words from it without saying what it means. unclear means you cannot decide from the blocks.",
+     "contradicts": "yes means the EXPLANATION states, as true, something one of the key ideas says is false. no means it states nothing the key ideas contradict; saying less than they say is not a contradiction. unclear means you cannot decide from the blocks. Judge only against the blocks, not against what you know from anywhere else."
+    },
+    "askings": [
+     "1, QUESTION, KEY_IDEAS in the sponsor's order, then EXPLANATION",
+     "2, EXPLANATION, then QUESTION and KEY_IDEAS listed in reverse, renumbered from 1"
+    ],
+    "mask": {
+     "C": "covered in both orders",
+     "M": "missing in both orders",
+     "Y": "contradicts in both orders",
+     "N": "contradicts nothing in both orders",
+     "U": "anything else, an unreadable answer included"
+    },
+    "outcomes": {
+     "pass": "every idea C and N",
+     "fail": "any idea M, or Y",
+     "unclear": "anything else"
+    },
+    "compared": "the whole mask by exact equality; every validator makes both askings itself inside one consensus block, disagrees if its own rerun raises, and never agrees with a model failure",
+    "before_the_round": "the explanation may not contain a key idea word for word, and may not read (case and spacing aside) as any explanation this course has already read; both are refused in code and cost no attempt",
+    "not_asked": "the model reads the question, the key ideas, the explanation and an appellant's reason, nothing else: no address, no amount, no id, no name",
+    "appeal": "within 600 seconds of a pass or a fail: the learner appeals a fail, the sponsor a pass, staking deposit // 4; the second reading replaces the first only if it is better for the appellant (for the learner pass > unclear > fail)",
+    "money": {
+     "open_course": "the reward times the seats, held from the sponsor's credit",
+     "enroll": "the deposit, held from the learner's credit",
+     "pass": "the deposit back to the learner, with the seat's reward",
+     "fail": "the attempt is spent; after 3 failed attempts the deposit and the seat's reward go to the sponsor",
+     "unclear": "nothing moves; the learner may submit again (at most 8 submissions in all)",
+     "appeal": "overturned: the stake back to the appellant; upheld: the stake to the other side",
+     "lapse": "after the course ends, anyone, for a seat still enrolled: the deposit and the seat's reward to the sponsor",
+     "close_course": "after the course ends, anyone: the reward of every untaken seat back to the sponsor",
+     "deposit": "anyone, to its own credit; the only payable call, it never raises",
+     "withdraw": "anyone, all of its own free credit",
+     "balance": "the contract holds exactly every held reward, deposit and stake and all free credit"
+    },
+    "who": {
+     "open_course": "anyone; the sender is the sponsor",
+     "enroll": "anyone but the sponsor, once per course, while it runs and has a seat",
+     "submit": "the learner of the seat, while it is enrolled and the course runs",
+     "appeal": "the learner a fail, the sponsor a pass, once, within the appeal window",
+     "settle": "anyone after the appeal window; before it the side that could appeal",
+     "lapse": "anyone, after the course ends",
+     "close_course": "anyone, after the course ends"
+    },
+    "sizes": {
+     "deposit_atto": [
+      "10000000000000000",
+      "10000000000000000000"
+     ],
+     "reward_atto": [
+      "0",
+      "10000000000000000000"
+     ],
+     "seats": [
+      1,
+      500
+     ],
+     "window_seconds": [
+      3600,
+      15552000
+     ],
+     "appeal_window_seconds": 600,
+     "title": [
+      5,
+      80
+     ],
+     "question": [
+      10,
+      240
+     ],
+     "key_ideas": [
+      2,
+      4
+     ],
+     "idea": [
+      10,
+      160
+     ],
+     "explanation": [
+      60,
+      1500
+     ],
+     "reason": [
+      10,
+      300
+     ],
+     "fails": 3,
+     "submissions": 8,
+     "rows_per_page": 20
+    },
+    "limits": [
+     "everything on chain is public: the key ideas are known in advance, so a course tests whether a learner can say them in their own words, not whether they can find them",
+     "the copy checks are exact (case and spacing aside): a light rewording of someone else's explanation passes them, and only the reading can tell whether it states the ideas",
+     "the network judges whether the explanation states the key ideas the sponsor wrote, never whether those ideas are true",
+     "addresses are free: one person can take a seat under several addresses, each paying a deposit"
+    ],
+    "untrusted": "every text a person writes is one line with no control or direction characters; in the prompt every angle bracket and look-alike becomes a round bracket, and each text sits between delimiter lines tagged with the start of the sha256 of its own fenced text"
+   }
+  }
+ },
+ "order": [
+  "deploy",
+  "deposit_sponsor",
+  "deposit_ana",
+  "deposit_bijan",
+  "deposit_cyrus",
+  "deposit_empty",
+  "openC1",
+  "openC2",
+  "enrollSponsor",
+  "enroll_ana",
+  "enroll_bijan",
+  "enroll_cyrus",
+  "submitWrong",
+  "submitCopied",
+  "submitA",
+  "submitDup",
+  "settleA",
+  "submitB1",
+  "appealB1",
+  "submitB2",
+  "settleB2early",
+  "settleB2",
+  "lapseEarly",
+  "lapseC",
+  "closeC1",
+  "closeC2",
+  "withdraw_sponsor",
+  "withdraw_ana",
+  "withdraw_bijan",
+  "withdraw_cyrus"
+ ],
+ "ids": {
+  "C1": "C1",
+  "C1closes": 1796908046,
+  "C2": "C2",
+  "C2closes": 1796908082,
+  "EA": "E1",
+  "EB": "E2",
+  "EC": "E3",
+  "SA": "S1",
+  "SB1": "S2",
+  "SB2": "S3",
+  "SB2end": 1796905575
+ },
+ "source_sha256": "bb796f129604db010c83e610cf0ec3022022a36d1b19f45cf76cb06fe37aec4b",
+ "accounts": {
+  "sponsor": "0xBFEc199EB13FD625B0713d158D196218a91d579f",
+  "ana": "0x9732E8Fbc68369D0BEC454122220cF2248574811",
+  "bijan": "0x2e22e638f42E3415B2B3Ec5A09982E38051AF555",
+  "cyrus": "0x4Bc931Da43E9014dd33a00135a9AD1F6c1d20AE6"
+ },
+ "funded": {
+  "sponsor": "2000000000000000000",
+  "ana": "1000000000000000000",
+  "bijan": "1000000000000000000",
+  "cyrus": "1000000000000000000"
+ },
+ "start": {
+  "sponsor": "2000000000000000000",
+  "ana": "1000000000000000000",
+  "bijan": "1000000000000000000",
+  "cyrus": "1000000000000000000"
+ },
+ "started": "2026-12-10T12:03:14.927Z",
+ "contract": "0xc3Ed82c5b426c5842087460107800e05095acfCF",
+ "credit": {
+  "sponsor": "525000000000000000",
+  "ana": "350000000000000000",
+  "bijan": "325000000000000000",
+  "cyrus": "100000000000000000"
+ },
+ "code": {
+  "address": "0xc3Ed82c5b426c5842087460107800e05095acfCF",
+  "bytes": 57051,
+  "sha256": "bb796f129604db010c83e610cf0ec3022022a36d1b19f45cf76cb06fe37aec4b",
+  "file_bytes": 57051,
+  "file_sha256": "bb796f129604db010c83e610cf0ec3022022a36d1b19f45cf76cb06fe37aec4b",
+  "identical": true
+ },
+ "end": {
+  "sponsor": "2024401452249994004",
+  "ana": "1049559101749995650",
+  "bijan": "1024244238249992185",
+  "cyrus": "899166021999991770"
+ },
+ "ended": "2026-12-10T21:05:16.005Z",
+ "money": {
+  "sponsor": {
+   "moved": "25000000000000000",
+   "want": "25000000000000000",
+   "fees": "598547750005996",
+   "net": "24401452249994004"
+  },
+  "ana": {
+   "moved": "50000000000000000",
+   "want": "50000000000000000",
+   "fees": "440898250004350",
+   "net": "49559101749995650"
+  },
+  "bijan": {
+   "moved": "25000000000000000",
+   "want": "25000000000000000",
+   "fees": "755761750007815",
+   "net": "24244238249992185"
+  },
+  "cyrus": {
+   "moved": "-100000000000000000",
+   "want": "-100000000000000000",
+   "fees": "833978000008230",
+   "net": "-100833978000008230"
+  }
+ },
+ "checks": {
+  "pass": 38,
+  "fail": 0
+ }
+}

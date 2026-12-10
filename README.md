@@ -61,6 +61,31 @@ pytest tests/ -q                 # offline: a stub runtime and scripted validato
 npm ci && node tests/on_chain/smoke.mjs   # against Studio, with throwaway accounts
 ```
 
+### The on-chain run
+
+One run of `tests/on_chain/smoke.mjs` on Studio (chain 61999), contract
+`0xc3Ed82c5b426c5842087460107800e05095acfCF`: 62 checks, 0 failed
+([run-checks.txt](tests/on_chain/run-checks.txt), every transaction in
+[run-record.json](tests/on_chain/run-record.json)). Among them: an English
+explanation read `CCC-N` and passed; one written to leave out the appeal idea
+read `CMC-N`, failed, and its appeal was upheld; the same learner's Persian
+explanation then read `CCC-N` and passed; an unanswered seat lapsed to the
+sponsor after the course ended; and the contract held exactly what it owed
+before every withdrawal.
+
+## The site
+
+`web/` is the Next.js site (a classroom blackboard; Persian text gets its own
+face and direction wherever it appears). It reads contract
+`0xBF5C6005482cF188A7B12e13d1106BE1d3C5C8D0`. A demo sponsor, derived on the
+server from `DEMO_KEY`, signs only `deposit` and `open_course` for two fixed
+demo courses, one in English and one in Persian; nothing a visitor types is
+signed by it.
+
+```bash
+cd web && npm ci && npm run build && DEMO_KEY=0x... npm start
+```
+
 ## Limits
 
 - The validators judge whether the explanation covers the ideas, not whether it is elegant.

@@ -1,0 +1,366 @@
+@import "tailwindcss";
+
+/* A classroom blackboard: a slate-green board in a wooden frame with a chalk tray, chalk writing in white,
+   yellow, green and pink, erased smudges behind the panels, and the lesson written in a hand. */
+
+@theme {
+  --color-paper: #23392f;
+  --color-paper-2: #2b4639;
+  --color-slate-deep: #1a2c24;
+  --color-ink: #f3f1e7;
+  --color-ink-2: #d9d7c9;
+  --color-ink-3: #a6b0a3;
+  --color-ok: #9be09a;
+  --color-no: #f5a097;
+  --color-warn: #f4d06f;
+  --color-wait: #a8cdf2;
+  --color-hl: #f4d06f;
+  --color-wood: #7a5233;
+  --color-wood-2: #5c3b22;
+  --font-head: var(--font-cabin-sketch), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-nunito), var(--font-vazir), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+  --font-hand: var(--font-kalam), var(--font-vazir), "Comic Sans MS", cursive;
+  --font-fa: var(--font-vazir), var(--font-nunito), sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    /* the classroom wall behind the board */
+    background-color: #e9e1d0;
+    background-image:
+      linear-gradient(90deg, rgba(122, 82, 51, 0.05) 1px, transparent 1px),
+      radial-gradient(circle at 20% 10%, rgba(255, 255, 255, 0.5), transparent 40%);
+    background-size: 22px 22px, auto;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-head);
+    letter-spacing: 0.01em;
+    line-height: 1.15;
+    font-weight: 700;
+  }
+  a {
+    text-underline-offset: 3px;
+  }
+  :focus-visible {
+    outline: 2.5px dashed var(--color-warn);
+    outline-offset: 3px;
+  }
+  /* Persian and Arabic text: its own face and direction, wherever it appears */
+  [dir="rtl"],
+  [dir="auto"]:dir(rtl),
+  .fa {
+    font-family: var(--font-fa);
+    line-height: 1.9;
+  }
+  ::selection {
+    background: rgba(244, 208, 111, 0.45);
+  }
+}
+
+@layer components {
+  /* ---- the board: slate in a wooden frame, with a chalk tray along the bottom ------------------ */
+  .board {
+    position: relative;
+    background-color: var(--color-paper);
+    background-image:
+      radial-gradient(ellipse 60% 40% at 25% 20%, rgba(255, 255, 255, 0.05), transparent 70%),
+      radial-gradient(ellipse 50% 35% at 80% 70%, rgba(255, 255, 255, 0.04), transparent 70%),
+      radial-gradient(ellipse 30% 20% at 60% 15%, rgba(255, 255, 255, 0.035), transparent 70%),
+      repeating-linear-gradient(8deg, rgba(255, 255, 255, 0.012) 0 2px, transparent 2px 6px);
+    border: 14px solid var(--color-wood);
+    border-image: linear-gradient(135deg, #8a5d3a, #5c3b22 40%, #7a5233 60%, #4d311c) 1;
+    box-shadow:
+      inset 0 0 60px rgba(0, 0, 0, 0.45),
+      0 2px 0 #3e2716,
+      0 24px 40px -18px rgba(60, 40, 20, 0.6);
+  }
+  .tray {
+    height: 16px;
+    margin: 0 10px;
+    background: linear-gradient(180deg, #6b462a, #4a2f1a);
+    border-radius: 0 0 6px 6px;
+    box-shadow: 0 6px 10px -6px rgba(0, 0, 0, 0.5);
+    position: relative;
+  }
+  /* two sticks of chalk and an eraser resting in the tray */
+  .tray::before {
+    content: "";
+    position: absolute;
+    top: -5px;
+    left: 12%;
+    width: 46px;
+    height: 7px;
+    border-radius: 3px;
+    background: #f7f5ec;
+    box-shadow: 64px 1px 0 -1px #f4d06f;
+  }
+  .tray::after {
+    content: "";
+    position: absolute;
+    top: -12px;
+    right: 14%;
+    width: 70px;
+    height: 14px;
+    border-radius: 3px;
+    background: linear-gradient(180deg, #d9d2c1 0 45%, #3a3a3a 45%);
+  }
+
+  /* a panel on the board: a chalk-drawn box over a half-erased patch */
+  .slip {
+    background: rgba(0, 0, 0, 0.14);
+    border: 2px solid rgba(243, 241, 231, 0.55);
+    border-radius: 6px 10px 7px 12px / 10px 6px 12px 7px;
+    box-shadow: inset 0 0 24px rgba(255, 255, 255, 0.04);
+  }
+  .taped {
+    position: relative;
+  }
+  .erased {
+    background-image: radial-gradient(ellipse 70% 60% at 50% 50%, rgba(255, 255, 255, 0.07), transparent 75%);
+  }
+
+  /* ---- chalk writing --------------------------------------------------------------------------- */
+  .head {
+    font-family: var(--font-head);
+  }
+  .hand {
+    font-family: var(--font-hand);
+    color: var(--color-ink-2);
+    line-height: 1.35;
+  }
+  .chalk {
+    text-shadow: 0 0 1px rgba(255, 255, 255, 0.55), 0 0 6px rgba(255, 255, 255, 0.12);
+  }
+  .chalk-yellow {
+    color: var(--color-warn);
+  }
+  .chalk-green {
+    color: var(--color-ok);
+  }
+  .chalk-pink {
+    color: var(--color-no);
+  }
+  .chalk-blue {
+    color: var(--color-wait);
+  }
+  /* a chalk underline drawn by hand */
+  .underline-chalk {
+    background-image: linear-gradient(transparent 82%, rgba(244, 208, 111, 0.7) 82% 90%, transparent 90%);
+    padding: 0 0.1em;
+  }
+  .form-label {
+    font-family: var(--font-head);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-ink-3);
+  }
+  .mono {
+    font-family: var(--font-mono);
+    font-size: 0.92em;
+  }
+  .link {
+    color: var(--color-wait);
+    text-decoration: underline;
+    text-decoration-style: dashed;
+  }
+  .link:hover {
+    color: var(--color-ink);
+  }
+
+  /* ---- buttons: chalk sticks and a dashed chalk outline ---------------------------------------- */
+  .tape {
+    --tape: #f3f1e7;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 6px 18px;
+    background: var(--tape);
+    color: var(--color-slate-deep);
+    font-family: var(--font-head);
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    border-radius: 20px 18px 22px 16px / 16px 22px 18px 20px;
+    box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.12), 0 3px 0 rgba(0, 0, 0, 0.35);
+    cursor: pointer;
+    transition: transform 80ms ease, filter 120ms ease;
+    text-align: center;
+  }
+  .tape:hover {
+    filter: brightness(1.06);
+  }
+  .tape:active {
+    transform: translateY(2px);
+    box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.12), 0 1px 0 rgba(0, 0, 0, 0.35);
+  }
+  .tape:disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+  }
+  .tape-green {
+    --tape: var(--color-ok);
+  }
+  .tape-red {
+    --tape: var(--color-no);
+  }
+  .tape-black {
+    --tape: var(--color-warn);
+  }
+  .tape-sm {
+    min-height: 34px;
+    padding: 3px 13px;
+    font-size: 15px;
+  }
+  .pencil-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 36px;
+    padding: 4px 13px;
+    border: 2px dashed rgba(243, 241, 231, 0.6);
+    border-radius: 14px 10px 16px 12px;
+    background: transparent;
+    color: var(--color-ink);
+    font-family: var(--font-head);
+    font-size: 15px;
+    cursor: pointer;
+  }
+  .pencil-btn:hover {
+    border-style: solid;
+    background: rgba(255, 255, 255, 0.05);
+  }
+  .pencil-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+
+  /* ---- the navigation: lesson words chalked along the top of the board ------------------------- */
+  .nav-word {
+    font-family: var(--font-head);
+    font-size: 18px;
+    color: var(--color-ink-2);
+    padding: 2px 4px;
+    white-space: nowrap;
+  }
+  .nav-word[aria-current="page"] {
+    color: var(--color-warn);
+    background-image: linear-gradient(transparent 85%, rgba(244, 208, 111, 0.75) 85% 93%, transparent 93%);
+  }
+
+  /* ---- form fields: a darker patch with a chalk line under it ---------------------------------- */
+  .field {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.22);
+    border: 0;
+    border-bottom: 2px solid rgba(243, 241, 231, 0.5);
+    border-radius: 6px 6px 0 0;
+    color: var(--color-ink);
+    padding: 9px 11px;
+    font-size: 16px;
+  }
+  .field::placeholder {
+    color: rgba(243, 241, 231, 0.38);
+  }
+  .field:focus {
+    outline: none;
+    border-bottom-color: var(--color-warn);
+    background: rgba(0, 0, 0, 0.3);
+  }
+
+  /* ---- a key idea's mark in a reading: a tick, a cross or a question mark in chalk ------------- */
+  .mark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    flex: none;
+    border-radius: 50%;
+    border: 2px solid currentColor;
+    font-family: var(--font-head);
+    font-size: 18px;
+    line-height: 1;
+  }
+  .mark-C {
+    color: var(--color-ok);
+  }
+  .mark-M {
+    color: var(--color-no);
+  }
+  .mark-U {
+    color: var(--color-warn);
+  }
+
+  /* ---- a transaction's stages: chalk circles filled in as the network reaches them ------------- */
+  .well {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid rgba(243, 241, 231, 0.5);
+  }
+  .well-on {
+    background: var(--color-ok);
+    border-color: var(--color-ok);
+  }
+  .well-warn {
+    background: var(--color-warn);
+    border-color: var(--color-warn);
+  }
+  .well-now {
+    border-color: var(--color-warn);
+    animation: pulse 1.2s ease-in-out infinite;
+  }
+  .vote {
+    width: 12px;
+    height: 12px;
+    border-radius: 2px;
+    border: 1.5px solid rgba(243, 241, 231, 0.45);
+  }
+  .vote-agree {
+    background: var(--color-ok);
+    border-color: var(--color-ok);
+  }
+  .vote-disagree {
+    background: var(--color-no);
+    border-color: var(--color-no);
+  }
+  .vote-idle {
+    background: rgba(243, 241, 231, 0.2);
+  }
+  /* a status written on the board in a chalk circle */
+  .badge {
+    display: inline-block;
+    padding: 1px 10px;
+    border: 2px solid currentColor;
+    border-radius: 16px 12px 18px 10px;
+    font-family: var(--font-head);
+    font-size: 15px;
+    white-space: nowrap;
+  }
+}
+
+@keyframes pulse {
+  50% {
+    transform: scale(1.18);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .well-now {
+    animation: none;
+  }
+}
