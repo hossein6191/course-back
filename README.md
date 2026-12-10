@@ -1,0 +1,70 @@
+# Course Back
+
+A sponsor puts up a reward per seat. A learner takes a seat with a small deposit and writes, in their own words and in any language, an explanation of the course's question. GenLayer validators read the explanation against the sponsor's two to four key ideas. If every idea is covered and nothing contradicts them, the learner gets the deposit back plus the reward. If not, they try again, up to three failed readings.
+
+The contract is [`contracts/course_back.py`](contracts/course_back.py) (GenVM v0.4, Studio v0.123 with fees).
+
+## What the validators are asked
+
+There is one asking per order. **Forward** shows QUESTION, KEY_IDEAS, EXPLANATION. **Backward** shows EXPLANATION first and lists the ideas reversed, and its answers are mapped back. For each idea the model answers `covered`, `missing` or `unclear`, and for the whole text whether it `contradicts` an idea: `yes`, `no` or `unclear`.
+
+| Mask | Built from |
+|---|---|
+| `C` / `M` / `U` per idea | covered in both orders / missing in both / anything else |
+| `-Y` / `-N` / `-U` | contradicts in both / in neither / anything else |
+
+| Outcome | When | Effect |
+|---|---|---|
+| **pass** | every idea `C` and `N` | after the 10-minute appeal window: deposit + reward to the learner |
+| **fail** | any `M`, or `Y` | one failed reading; at the third, deposit + reward go to the sponsor |
+| **unclear** | anything else | nothing moves, no fail counted |
+
+Code decides the outcome from the mask, not the model. Every validator reruns both askings and agrees only if the whole mask is equal.
+
+## Checked before any model runs
+
+- An explanation that contains a key idea word for word is refused.
+- An explanation already read in this course, after case and spacing are normalised, is refused. This stops copying another learner.
+- Text must be one line with no control or bidirectional-override characters. Persian ZWNJ is allowed. Angle brackets and their look-alikes are fenced to round brackets.
+- The model sees the question, the ideas, the explanation and an appellant's reason. It never sees an address, an amount or an id.
+
+## Appeal
+
+**Who:**
+- The learner may appeal a fail.
+- The sponsor may appeal a pass.
+
+**When and what it costs:** once, inside the window, staking a quarter of the deposit.
+
+**How it is decided:** both askings run again with the reason fenced as one party's argument.
+
+**Result:**
+- A better result for the appellant replaces the first one, and the stake comes back.
+- Otherwise the stake goes to the other side.
+
+## Money
+
+All money moves as credit inside the contract:
+- `deposit()` adds credit.
+- `withdraw()` pays out all of your free credit.
+- `open_course` holds reward × seats from the sponsor's credit.
+- `close_course` returns the rewards of untaken seats once the course ends.
+- `lapse` sends an unfinished seat's deposit and reward to the sponsor after the end.
+
+`stats().balance_owed` always equals what the contract holds.
+
+## Tests
+
+```bash
+pip install -r requirements-dev.txt
+pytest tests/ -q                 # offline: a stub runtime and scripted validators, no network
+npm ci && node tests/on_chain/smoke.mjs   # against Studio, with throwaway accounts
+```
+
+## Limits
+
+- The validators judge whether the explanation covers the ideas, not whether it is elegant.
+- A learner who paraphrases another learner's explanation is not caught. Only an exact (normalised) copy is.
+- Text only.
+
+License: MIT.
