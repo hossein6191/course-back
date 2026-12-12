@@ -578,7 +578,7 @@ export function WalletButton() {
           {w.connecting ? "Connecting…" : "Connect"}
         </Button>
         {w.error && (
-          <span role="alert" className="slip absolute top-full right-0 z-50 mt-1 w-max max-w-64 px-2 py-1 text-right text-xs text-no">
+          <span role="alert" className="slip slip-solid absolute top-full right-0 z-50 mt-1 w-max max-w-64 px-2 py-1 text-right text-xs text-no">
             {w.error}
           </span>
         )}
@@ -621,7 +621,7 @@ export function WalletButton() {
         <span className="mono hidden text-ink-3 sm:inline">{formatGen(w.balanceAtto)}</span>
       </button>
       {open && (
-        <div role="menu" className="slip absolute right-0 z-50 mt-1.5 flex w-64 max-w-[calc(100vw-2rem)] flex-col gap-0.5 p-1.5 text-sm">
+        <div role="menu" className="slip slip-solid absolute right-0 z-50 mt-1.5 flex w-64 max-w-[calc(100vw-2rem)] flex-col gap-0.5 p-1.5 text-sm">
           <div className="px-2 py-1 text-xs text-ink-3">{w.onStudio ? "GenLayer Studio · 61999" : `On ${chainName(w.chainId)}`}</div>
           <div className="px-2 pb-1 text-xs text-ink-3 sm:hidden">
             Balance <span className="mono text-ink">{formatGen(w.balanceAtto)}</span>
@@ -676,7 +676,7 @@ function WalletPicker({ open, onClose, heading, intro, children }: { open: boole
         if (e.target === ref.current) onClose();
       }}
       aria-labelledby="wallet-picker-title"
-      className="slip m-auto w-[min(26rem,calc(100vw-2rem))] p-5 text-ink backdrop:bg-ink/50"
+      className="slip slip-solid m-auto w-[min(26rem,calc(100vw-2rem))] p-5 text-ink backdrop:bg-ink/50"
     >
       <h2 id="wallet-picker-title" className="head text-2xl font-bold">
         {heading}
