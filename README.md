@@ -64,7 +64,7 @@ npm ci && node tests/on_chain/smoke.mjs   # against Studio, with throwaway accou
 ### The on-chain run
 
 One run of `tests/on_chain/smoke.mjs` on Studio (chain 61999), contract
-`0xc3Ed82c5b426c5842087460107800e05095acfCF`: 62 checks, 0 failed
+`0xc3Ed82c5b426c5842087460107800e05095acfCF`: 38 checks, 0 failed
 ([run-checks.txt](tests/on_chain/run-checks.txt), every transaction in
 [run-record.json](tests/on_chain/run-record.json)). Among them: an English
 explanation read `CCC-N` and passed; one written to leave out the appeal idea

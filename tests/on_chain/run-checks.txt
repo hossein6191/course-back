@@ -22,30 +22,6 @@ PASS  BIJAN's Persian explanation is read: pass CCC-N (written to pass)  - 3 agr
 PASS  CYRUS may not settle a pass inside its appeal window  - [EXPECTED] S3 may be appealed for another 541 seconds; until then only the sponsor may settle it, which waives that appeal
 PASS  CYRUS settles S3 after the window: BIJAN passed  - 3 agree, 0 disagree, 2 idle
 PASS  CYRUS lapses his own seat before C2 ends: refused  - [EXPECTED] C2 runs until 1796908082, 2448 seconds from now
-PASS  the network charges fees (Studio v0.123), and quotes a deposit for every transaction  - fee deposit quoted 0.10000000000001036 GEN
-PASS  SPONSOR deploys contracts/course_back.py  - 3 agree, 0 disagree, 2 idle  0xc3Ed82c5b426c5842087460107800e05095acfCF
-PASS  SPONSOR deposits 0.5 GEN of credit  - 4 agree, 0 disagree, 1 idle
-PASS  ANA deposits 0.3 GEN of credit  - 3 agree, 0 disagree, 2 idle
-PASS  BIJAN deposits 0.3 GEN of credit  - 3 agree, 0 disagree, 2 idle
-PASS  CYRUS deposits 0.2 GEN of credit  - 3 agree, 0 disagree, 2 idle
-PASS  CYRUS's empty deposit is refused without raising  - {"ok": false, "reason": "send the credit to add with the call", "returned": "0"}
-PASS  SPONSOR opens C1: three seats, 0.1 GEN deposit, 0.05 GEN reward, the 0.15 GEN pool held  - 3 agree, 0 disagree, 2 idle
-PASS  SPONSOR opens C2: one seat  - 3 agree, 0 disagree, 2 idle
-PASS  SPONSOR may not take a seat in its own course  - [EXPECTED] the sponsor of C1 may not take a seat in it
-PASS  ANA takes a seat in C1: E1, 0.1 GEN deposit held  - 3 agree, 0 disagree, 2 idle
-PASS  BIJAN takes a seat in C1: E2, 0.1 GEN deposit held  - 3 agree, 0 disagree, 2 idle
-PASS  CYRUS takes a seat in C2: E3, 0.1 GEN deposit held  - 3 agree, 0 disagree, 2 idle
-PASS  CYRUS submits for ANA's seat E1: refused  - [EXPECTED] only the learner of E1 may submit for it
-PASS  BIJAN pastes a key idea word for word: refused before any model is asked  - [EXPECTED] the explanation contains key idea 2 word for word; say it in your own words
-PASS  ANA's explanation is read: pass CCC-N (written to pass: every idea covered)  - 3 agree, 0 disagree, 2 idle
-PASS  BIJAN sends ANA's explanation in capitals: refused as already read  - [EXPECTED] this explanation reads exactly as one C1 has already read (S1); write your own
-PASS  SPONSOR settles S1 at once, waiving its appeal: ANA passed, 0.15 GEN to her credit  - 3 agree, 0 disagree, 2 idle
-PASS  BIJAN's first explanation is read: fail CMC-N (written to fail: the appeal idea is missing)  - 3 agree, 1 disagree, 1 idle
-PASS  BIJAN appeals S2: upheld, fail CMC-N; the stake to the sponsor  - 3 agree, 1 disagree, 1 idle
-PASS  BIJAN's Persian explanation is read: pass CCC-N (written to pass)  - 3 agree, 1 disagree, 1 idle
-PASS  CYRUS may not settle a pass inside its appeal window  - [EXPECTED] S3 may be appealed for another 541 seconds; until then only the sponsor may settle it, which waives that appeal
-PASS  CYRUS settles S3 after the window: BIJAN passed  - 3 agree, 0 disagree, 2 idle
-PASS  CYRUS lapses his own seat before C2 ends: refused  - [EXPECTED] C2 runs until 1796908082, 2448 seconds from now
 PASS  ANA lapses CYRUS's seat E3 after C2 ended: 0.15 GEN to the sponsor  - 4 agree, 0 disagree, 1 idle
 PASS  CYRUS closes C1: the untaken seat's 0.05 GEN back to the sponsor  - 3 agree, 0 disagree, 2 idle
 PASS  CYRUS closes C2: no untaken seat  - 3 agree, 0 disagree, 2 idle

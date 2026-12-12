@@ -6,7 +6,7 @@ import { Mark, PageHead } from "@/components/board";
 import { REPO_URL } from "@/lib/config";
 
 const STEPS: [string, string][] = [
-  ["Two checks in code, before any model", "An explanation that contains a key idea word for word is refused, and so is one that reads the same (case and spacing aside) as an explanation this course already read. Nothing is charged for a refusal."],
+  ["Two checks in code, before any model", "An explanation that contains a key idea word for word is refused, and so is one that reads the same (case and spacing aside) as an explanation this course already read. A refusal moves no deposit and spends no attempt; only the small network fee is used."],
   ["Every validator reads it twice", "Each validator asks, for every key idea, whether the text covers it, once with the question first and once with the explanation first and the ideas in reverse order. It also asks whether the text contradicts any idea. An idea counts as covered only when both orders say so."],
   ["One letter per idea", "The answers become a mask like CCC-N: C covered, M missing, U the orders disagreed; then Y, N or U for a contradiction. Validators must produce the same mask, letter for letter, or the round goes to new validators."],
   ["Code turns the mask into a result", "Every C and N: pass. Any M or a Y: fail. Anything unclear: nothing moves and no failed reading is counted."],
