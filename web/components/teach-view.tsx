@@ -12,6 +12,7 @@ import { CreditBox, useCredit } from "@/components/credit-box";
 import { SignState, TxWells } from "@/components/tx-wells";
 import { useTx } from "@/components/use-tx";
 import { useWallet } from "@/components/wallet";
+import { EXAMPLES } from "@/lib/samples";
 import { gen, parseGen } from "@/lib/format";
 import { checkIdeas, QUESTION_MAX, QUESTION_MIN, textProblem, TITLE_MAX, TITLE_MIN } from "@/lib/rules";
 
@@ -62,6 +63,25 @@ export function TeachView() {
             void tx.start({ fn: "open_course", args: [title.trim(), question.trim(), lines.join(" | "), dep, rew, n, days * 86400], label: `Open “${title.trim()}”` });
           }}
         >
+          <div>
+            <p className="form-label">Start from an example</p>
+            <div className="mt-1 flex flex-wrap gap-2">
+              {EXAMPLES.map((x) => (
+                <Button
+                  key={x.label}
+                  size="sm"
+                  variant="plain"
+                  onClick={() => {
+                    setTitle(x.title);
+                    setQuestion(x.question);
+                    setIdeas(x.ideas.join("\n"));
+                  }}
+                >
+                  <span dir="auto">{x.label}</span>
+                </Button>
+              ))}
+            </div>
+          </div>
           <label className="grid gap-1">
             <span className="form-label">Title</span>
             <input dir="auto" className="field" value={title} onChange={(e) => setTitle(e.target.value)} placeholder="Why the sky is blue" maxLength={TITLE_MAX} />

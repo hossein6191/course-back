@@ -73,6 +73,12 @@ explanation then read `CCC-N` and passed; an unanswered seat lapsed to the
 sponsor after the course ended; and the contract held exactly what it owed
 before every withdrawal.
 
+The site offers ready-made texts for the demo lesson. Every wording in
+`web/lib/samples.ts` was handed to the validators once
+(`web/tools/try-samples.mjs`, test contract `0xc3Ed82c5b426c5842087460107800e05095acfCF`):
+18 of 18 read as their button says
+([sample-checks.txt](tests/on_chain/sample-checks.txt)).
+
 ## The site
 
 `web/` is the Next.js site (a classroom blackboard; Persian text gets its own

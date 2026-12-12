@@ -18,6 +18,8 @@ import { addressUrl, readAllSubmissions, readCourse, readSeatIn, readSeatsOf, ty
 import { checkExplanation, checkReason, EXPLANATION_MAX, EXPLANATION_MIN, REASON_MAX } from "@/lib/rules";
 import { gen, short, span } from "@/lib/format";
 import { seatGuide } from "@/lib/guide";
+import { isDemoLesson, KINDS, REASONS, sampleFor } from "@/lib/samples";
+import { LANGS } from "@/lib/demo-script";
 import { readMask, type Course, type Seat, type Submission } from "@/lib/parse";
 
 export function CourseView({ id }: { id: string }) {
@@ -162,6 +164,26 @@ function ExplainForm({ course, seat, send, busy }: { course: Course; seat: Seat;
         if (!problem) send({ fn: "submit", args: [seat.id, text.trim()], label: `Explanation for ${seat.id}`, judged: true });
       }}
     >
+      {isDemoLesson(course.ideas) && (
+        <div className="slip mb-4 px-4 py-3">
+          <p className="form-label">Not sure what to write? Start from one of these</p>
+          <p className="mt-1 text-[14.5px] text-ink-3">Press one to fill the box, then edit it or hand it in as it is. Press again for another wording: the course never reads the same text twice. Either language works in either course.</p>
+          <div className="mt-3 grid gap-3 sm:grid-cols-3">
+            {KINDS.map((k) => (
+              <div key={k.key}>
+                <div className="flex flex-wrap gap-2">
+                  {LANGS.map((l) => (
+                    <Button key={l} size="sm" variant="plain" onClick={() => setText(sampleFor(k.key, l))}>
+                      <span dir={l === "fa" ? "rtl" : "ltr"}>{l === "fa" ? k.fa : k.en}</span>
+                    </Button>
+                  ))}
+                </div>
+                <p className="mt-1 text-[13.5px] text-ink-3">{k.expect}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
       <label htmlFor="explain" className="form-label">
         Your explanation, in any language
       </label>
@@ -273,6 +295,14 @@ function Reading({ course, sub, me, learner, now, send, busy }: { course: Course
             if (!reasonProblem) send({ fn: "appeal", args: [sub.id, reason.trim()], label: `Appeal ${sub.id}`, judged: true, stake });
           }}
         >
+          <p className="text-[14px] text-ink-3">Use one of these only if it is true of this text, or write your own:</p>
+          <div className="mt-1 mb-3 grid justify-items-start gap-1.5">
+            {REASONS[me === learner ? "learner" : "sponsor"].map((x) => (
+              <button key={x} type="button" className="link text-left text-[14.5px]" onClick={() => setReason(x)}>
+                {x}
+              </button>
+            ))}
+          </div>
           <label className="form-label" htmlFor={`why-${sub.id}`}>
             Why the reading is wrong, in one line
           </label>
